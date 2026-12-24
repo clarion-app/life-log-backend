@@ -253,12 +253,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/clarion-app/eloquent-multichain-bridge.git",
-                "reference": "c091721df8471d464b2b2504f6031809daa7e4a6"
+                "reference": "d7605466f861307ece7fc8e7f47416e55b513098"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/clarion-app/eloquent-multichain-bridge/zipball/c091721df8471d464b2b2504f6031809daa7e4a6",
-                "reference": "c091721df8471d464b2b2504f6031809daa7e4a6",
+                "url": "https://api.github.com/repos/clarion-app/eloquent-multichain-bridge/zipball/d7605466f861307ece7fc8e7f47416e55b513098",
+                "reference": "d7605466f861307ece7fc8e7f47416e55b513098",
                 "shasum": ""
             },
             "require": {
@@ -294,7 +294,7 @@
                 "issues": "https://github.com/clarion-app/eloquent-multichain-bridge/issues",
                 "source": "https://github.com/clarion-app/eloquent-multichain-bridge/tree/main"
             },
-            "time": "2026-03-08T03:01:31+00:00"
+            "time": "2026-07-19T16:28:52+00:00"
         },
         {
             "name": "clarion-app/http-queue",
