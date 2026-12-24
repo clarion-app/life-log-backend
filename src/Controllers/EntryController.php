@@ -4,7 +4,10 @@ namespace ClarionApp\LifeLogBackend\Controllers;
 
 use Illuminate\Http\Request;
 use ClarionApp\LifeLogBackend\Models\Entry;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Support\Facades\Auth;
+use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use App\Http\Controllers\Controller;
 
 class EntryController extends Controller
@@ -60,7 +63,7 @@ class EntryController extends Controller
      */
     public function show($id)
     {
-        $entry = Entry::where('user_id', Auth::id())->with('contacts')->findOrFail($id);
+        $entry = $this->ownedOrNotFound(Entry::where('user_id', Auth::id())->with('contacts'), $id);
         return response()->json($entry);
     }
 
@@ -73,7 +76,7 @@ class EntryController extends Controller
      */
     public function update(Request $request, $id)
     {
-        $entry = Entry::where('user_id', Auth::id())->findOrFail($id);
+        $entry = $this->ownedOrNotFound(Entry::where('user_id', Auth::id()), $id);
 
         $validatedData = $request->validate([
             'title' => 'required|string|max:255',
@@ -105,9 +108,26 @@ class EntryController extends Controller
      */
     public function destroy($id)
     {
-        $entry = Entry::where('user_id', Auth::id())->findOrFail($id);
+        $entry = $this->ownedOrNotFound(Entry::where('user_id', Auth::id()), $id);
         $entry->delete();
 
         return response()->json(null, 204);
+    }
+
+    /**
+     * The caller's own entry with this id, or a 404 whose message names the
+     * model and the id, as Laravel 11 answered for a missing model. Laravel
+     * 13 answers a bare "Not Found" unless debug is on, so the not-found
+     * answer is made here, the same on both lines.
+     *
+     * @param  string  $id
+     */
+    private function ownedOrNotFound(Builder $query, $id): Entry
+    {
+        try {
+            return $query->findOrFail($id);
+        } catch (ModelNotFoundException $e) {
+            throw new NotFoundHttpException($e->getMessage(), $e);
+        }
     }
 }

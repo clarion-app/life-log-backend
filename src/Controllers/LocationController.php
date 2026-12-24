@@ -4,7 +4,10 @@ namespace ClarionApp\LifeLogBackend\Controllers;
 
 use Illuminate\Http\Request;
 use ClarionApp\LifeLogBackend\Models\Location;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Support\Facades\Auth;
+use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use App\Http\Controllers\Controller;
 
 class LocationController extends Controller
@@ -60,7 +63,7 @@ class LocationController extends Controller
      */
     public function show($id)
     {
-        $location = Location::where('user_id', Auth::id())->with('contacts')->findOrFail($id);
+        $location = $this->ownedOrNotFound(Location::where('user_id', Auth::id())->with('contacts'), $id);
         return response()->json($location);
     }
 
@@ -73,7 +76,7 @@ class LocationController extends Controller
      */
     public function update(Request $request, $id)
     {
-        $location = Location::where('user_id', Auth::id())->findOrFail($id);
+        $location = $this->ownedOrNotFound(Location::where('user_id', Auth::id()), $id);
 
         $validatedData = $request->validate([
             'latitude' => 'required|numeric|between:-90,90',
@@ -105,9 +108,26 @@ class LocationController extends Controller
      */
     public function destroy($id)
     {
-        $location = Location::where('user_id', Auth::id())->findOrFail($id);
+        $location = $this->ownedOrNotFound(Location::where('user_id', Auth::id()), $id);
         $location->delete();
 
         return response()->json(null, 204);
+    }
+
+    /**
+     * The caller's own location with this id, or a 404 whose message names the
+     * model and the id, as Laravel 11 answered for a missing model. Laravel
+     * 13 answers a bare "Not Found" unless debug is on, so the not-found
+     * answer is made here, the same on both lines.
+     *
+     * @param  string  $id
+     */
+    private function ownedOrNotFound(Builder $query, $id): Location
+    {
+        try {
+            return $query->findOrFail($id);
+        } catch (ModelNotFoundException $e) {
+            throw new NotFoundHttpException($e->getMessage(), $e);
+        }
     }
 }

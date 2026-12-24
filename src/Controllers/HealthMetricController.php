@@ -4,7 +4,10 @@ namespace ClarionApp\LifeLogBackend\Controllers;
 
 use Illuminate\Http\Request;
 use ClarionApp\LifeLogBackend\Models\HealthMetric;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Support\Facades\Auth;
+use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Illuminate\Routing\Controller;
 
 class HealthMetricController extends Controller
@@ -175,7 +178,7 @@ class HealthMetricController extends Controller
      */
     public function show($id)
     {
-        $metric = HealthMetric::where('user_id', Auth::id())->findOrFail($id);
+        $metric = $this->ownedOrNotFound(HealthMetric::where('user_id', Auth::id()), $id);
         return response()->json($metric);
     }
 
@@ -188,7 +191,7 @@ class HealthMetricController extends Controller
      */
     public function update(Request $request, $id)
     {
-        $metric = HealthMetric::where('user_id', Auth::id())->findOrFail($id);
+        $metric = $this->ownedOrNotFound(HealthMetric::where('user_id', Auth::id()), $id);
 
         $validatedData = $request->validate([
             'type' => 'required|string|max:255',
@@ -220,9 +223,26 @@ class HealthMetricController extends Controller
      */
     public function destroy($id)
     {
-        $metric = HealthMetric::where('user_id', Auth::id())->findOrFail($id);
+        $metric = $this->ownedOrNotFound(HealthMetric::where('user_id', Auth::id()), $id);
         $metric->delete();
 
         return response()->json(null, 204);
+    }
+
+    /**
+     * The caller's own health metric with this id, or a 404 whose message names the
+     * model and the id, as Laravel 11 answered for a missing model. Laravel
+     * 13 answers a bare "Not Found" unless debug is on, so the not-found
+     * answer is made here, the same on both lines.
+     *
+     * @param  string  $id
+     */
+    private function ownedOrNotFound(Builder $query, $id): HealthMetric
+    {
+        try {
+            return $query->findOrFail($id);
+        } catch (ModelNotFoundException $e) {
+            throw new NotFoundHttpException($e->getMessage(), $e);
+        }
     }
 }

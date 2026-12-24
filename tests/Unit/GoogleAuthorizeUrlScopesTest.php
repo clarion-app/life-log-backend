@@ -59,7 +59,7 @@ class GoogleAuthorizeUrlScopesTest extends TestCase
     /**
      * @return array<string, string>
      */
-    private function query(string $url): array
+    private function queryOf(string $url): array
     {
         parse_str(parse_url($url, PHP_URL_QUERY), $query);
 
@@ -69,7 +69,7 @@ class GoogleAuthorizeUrlScopesTest extends TestCase
     /** @test the decoded scope parameter is a space-delimited list of three scopes */
     public function scopeParameterDecodesToThreeSpaceDelimitedScopes(): void
     {
-        $query = $this->query($this->authorizeUrl());
+        $query = $this->queryOf($this->authorizeUrl());
 
         $requested = explode(' ', $query['scope']);
         $expected  = collect(ScopeBundle::all())->map(fn ($b) => $b->scopeString())->all();
@@ -84,7 +84,7 @@ class GoogleAuthorizeUrlScopesTest extends TestCase
     /** @test no scope token carries a stray separator */
     public function noScopeTokenContainsASeparatorCharacter(): void
     {
-        $query = $this->query($this->authorizeUrl());
+        $query = $this->queryOf($this->authorizeUrl());
 
         foreach (explode(' ', $query['scope']) as $scope) {
             $this->assertStringNotContainsString(
@@ -100,7 +100,7 @@ class GoogleAuthorizeUrlScopesTest extends TestCase
     /** @test each requested scope is one Google recognises as a bundle */
     public function everyRequestedScopeResolvesToAKnownBundle(): void
     {
-        $query = $this->query($this->authorizeUrl());
+        $query = $this->queryOf($this->authorizeUrl());
 
         foreach (explode(' ', $query['scope']) as $scope) {
             $this->assertNotNull(
