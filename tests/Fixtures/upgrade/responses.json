@@ -1,0 +1,1260 @@
+{
+    "answers": [
+        {
+            "body": {
+                "message": "Unauthenticated."
+            },
+            "content_type": "application/json",
+            "request": "GET entry: signed out",
+            "status": 401
+        },
+        {
+            "body": [],
+            "content_type": "application/json",
+            "request": "GET location: none yet",
+            "status": 200
+        },
+        {
+            "body": {
+                "contacts": [
+                    {
+                        "created_at": "2026-12-23 12:34:56",
+                        "deleted_at": null,
+                        "id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                        "name": "A Contact",
+                        "pivot": {
+                            "contact_id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                            "location_id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742"
+                        },
+                        "type": "personal",
+                        "updated_at": "2026-12-23 12:34:56",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "created_at": "2026-12-23 12:34:58",
+                "description": "A bridge",
+                "id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742",
+                "latitude": 51.5007,
+                "longitude": -0.1246,
+                "updated_at": "2026-12-23 12:34:58",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "visited_at": "2026-12-22 09:30:00"
+            },
+            "content_type": "application/json",
+            "request": "POST location",
+            "status": 201
+        },
+        {
+            "body": {
+                "errors": {
+                    "latitude": [
+                        "The latitude field must be between -90 and 90."
+                    ]
+                },
+                "message": "The latitude field must be between -90 and 90."
+            },
+            "content_type": "application/json",
+            "request": "POST location: latitude out of range",
+            "status": 422
+        },
+        {
+            "body": {
+                "errors": {
+                    "contacts.0": [
+                        "The selected contacts.0 is invalid."
+                    ]
+                },
+                "message": "The selected contacts.0 is invalid."
+            },
+            "content_type": "application/json",
+            "request": "POST location: unknown contact",
+            "status": 422
+        },
+        {
+            "body": {
+                "contacts": [
+                    {
+                        "created_at": "2026-12-23 12:34:56",
+                        "deleted_at": null,
+                        "id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                        "name": "A Contact",
+                        "pivot": {
+                            "contact_id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                            "location_id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742"
+                        },
+                        "type": "personal",
+                        "updated_at": "2026-12-23 12:34:56",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "created_at": "2026-12-23 12:34:58",
+                "deleted_at": null,
+                "description": "A bridge",
+                "id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742",
+                "latitude": 51.5007,
+                "longitude": -0.1246,
+                "updated_at": "2026-12-23 12:34:58",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "visited_at": "2026-12-22 09:30:00"
+            },
+            "content_type": "application/json",
+            "request": "GET location/{id}",
+            "status": 200
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\Location] f0e1d2c3-b4a5-4968-8776-655443322110"
+            },
+            "content_type": "application/json",
+            "request": "GET location/{id}: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "contacts": [],
+                "created_at": "2026-12-23 12:34:58",
+                "deleted_at": null,
+                "description": null,
+                "id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742",
+                "latitude": "48.85837",
+                "longitude": "2.294481",
+                "updated_at": "2026-12-23 12:35:03",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "visited_at": null
+            },
+            "content_type": "application/json",
+            "request": "PUT location/{id}",
+            "status": 200
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\Location] f0e1d2c3-b4a5-4968-8776-655443322110"
+            },
+            "content_type": "application/json",
+            "request": "PUT location/{id}: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "contacts": [
+                    {
+                        "created_at": "2026-12-23 12:34:56",
+                        "deleted_at": null,
+                        "id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                        "name": "A Contact",
+                        "pivot": {
+                            "contact_id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                            "entry_id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6"
+                        },
+                        "type": "personal",
+                        "updated_at": "2026-12-23 12:34:56",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "content": "Walked — très bien.",
+                "created_at": "2026-12-23 12:35:05",
+                "entry_date": "2026-12-22 18:00:00",
+                "id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6",
+                "location_id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742",
+                "title": "A day out",
+                "updated_at": "2026-12-23 12:35:05",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+            },
+            "content_type": "application/json",
+            "request": "POST entry",
+            "status": 201
+        },
+        {
+            "body": {
+                "errors": {
+                    "title": [
+                        "The title field is required."
+                    ]
+                },
+                "message": "The title field is required."
+            },
+            "content_type": "application/json",
+            "request": "POST entry: no title",
+            "status": 422
+        },
+        {
+            "body": {
+                "errors": {
+                    "entry_date": [
+                        "The entry date field must be a valid date."
+                    ],
+                    "location_id": [
+                        "The selected location id is invalid."
+                    ]
+                },
+                "message": "The entry date field must be a valid date. (and 1 more error)"
+            },
+            "content_type": "application/json",
+            "request": "POST entry: unknown location",
+            "status": 422
+        },
+        {
+            "body": [
+                {
+                    "contacts": [
+                        {
+                            "created_at": "2026-12-23 12:34:56",
+                            "deleted_at": null,
+                            "id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                            "name": "A Contact",
+                            "pivot": {
+                                "contact_id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                                "entry_id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6"
+                            },
+                            "type": "personal",
+                            "updated_at": "2026-12-23 12:34:56",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                        }
+                    ],
+                    "content": "Walked — très bien.",
+                    "created_at": "2026-12-23 12:35:05",
+                    "deleted_at": null,
+                    "entry_date": "2026-12-22 18:00:00",
+                    "id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6",
+                    "location_id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742",
+                    "title": "A day out",
+                    "updated_at": "2026-12-23 12:35:05",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                }
+            ],
+            "content_type": "application/json",
+            "request": "GET entry",
+            "status": 200
+        },
+        {
+            "body": {
+                "contacts": [
+                    {
+                        "created_at": "2026-12-23 12:34:56",
+                        "deleted_at": null,
+                        "id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                        "name": "A Contact",
+                        "pivot": {
+                            "contact_id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                            "entry_id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6"
+                        },
+                        "type": "personal",
+                        "updated_at": "2026-12-23 12:34:56",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "content": "Walked — très bien.",
+                "created_at": "2026-12-23 12:35:05",
+                "deleted_at": null,
+                "entry_date": "2026-12-22 18:00:00",
+                "id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6",
+                "location_id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742",
+                "title": "A day out",
+                "updated_at": "2026-12-23 12:35:05",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+            },
+            "content_type": "application/json",
+            "request": "GET entry/{id}",
+            "status": 200
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\Entry] f0e1d2c3-b4a5-4968-8776-655443322110"
+            },
+            "content_type": "application/json",
+            "request": "GET entry/{id}: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "contacts": [
+                    {
+                        "created_at": "2026-12-23 12:34:56",
+                        "deleted_at": null,
+                        "id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                        "name": "A Contact",
+                        "pivot": {
+                            "contact_id": "9e4a1c5d-7f6b-4a02-8c34-5e6f7a8b9c0d",
+                            "entry_id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6"
+                        },
+                        "type": "personal",
+                        "updated_at": "2026-12-23 12:34:56",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "content": "Walked further.",
+                "created_at": "2026-12-23 12:35:05",
+                "deleted_at": null,
+                "entry_date": "2026-12-22",
+                "id": "9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6",
+                "location_id": null,
+                "title": "A long day out",
+                "updated_at": "2026-12-23 12:35:11",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+            },
+            "content_type": "application/json",
+            "request": "PUT entry/{id}",
+            "status": 200
+        },
+        {
+            "body": [
+                {
+                    "contacts": [],
+                    "created_at": "2026-12-23 12:34:58",
+                    "deleted_at": null,
+                    "description": null,
+                    "id": "99ccc8d0-7550-49ac-8bbb-8ff14395b742",
+                    "latitude": 48.85837,
+                    "longitude": 2.294481,
+                    "updated_at": "2026-12-23 12:35:03",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                    "visited_at": null
+                }
+            ],
+            "content_type": "application/json",
+            "request": "GET location: with one",
+            "status": 200
+        },
+        {
+            "body": {
+                "created_at": "2026-12-23 12:35:13",
+                "id": "8258259a-21f0-44aa-ba6c-08a66a894251",
+                "recorded_at": "2026-12-22 00:00:00",
+                "source": "scale",
+                "type": "weight",
+                "unit": "kg",
+                "updated_at": "2026-12-23 12:35:13",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "value": "12.3457"
+            },
+            "content_type": "application/json",
+            "request": "POST health-metric: value 0",
+            "status": 201
+        },
+        {
+            "body": {
+                "created_at": "2026-12-23 12:35:14",
+                "id": "533dfa06-a8ff-498c-a09e-4ef4a041188d",
+                "recorded_at": "2026-12-22 01:00:00",
+                "source": "manual",
+                "type": "weight",
+                "updated_at": "2026-12-23 12:35:14",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "value": "0.3000"
+            },
+            "content_type": "application/json",
+            "request": "POST health-metric: value 1",
+            "status": 201
+        },
+        {
+            "body": {
+                "created_at": "2026-12-23 12:35:15",
+                "id": "59653078-725f-4207-a517-ce6bb366c509",
+                "recorded_at": "2026-12-22 02:00:00",
+                "source": "manual",
+                "type": "weight",
+                "updated_at": "2026-12-23 12:35:15",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "value": "-5.5000"
+            },
+            "content_type": "application/json",
+            "request": "POST health-metric: value 2",
+            "status": 201
+        },
+        {
+            "body": {
+                "created_at": "2026-12-23 12:35:16",
+                "id": "daf4e3ee-fec0-481a-87c7-bf5d0236459e",
+                "recorded_at": "2026-12-22 03:00:00",
+                "source": "manual",
+                "type": "weight",
+                "updated_at": "2026-12-23 12:35:16",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "value": "999999999999.9999"
+            },
+            "content_type": "application/json",
+            "request": "POST health-metric: value 3",
+            "status": 201
+        },
+        {
+            "body": {
+                "created_at": "2026-12-23 12:35:17",
+                "id": "c57e839e-278d-4337-b35a-6f12ca8508c5",
+                "recorded_at": "2026-12-22 04:00:00",
+                "source": "manual",
+                "type": "steps",
+                "updated_at": "2026-12-23 12:35:17",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "value": "7.0000"
+            },
+            "content_type": "application/json",
+            "request": "POST health-metric: value 4",
+            "status": 201
+        },
+        {
+            "body": {
+                "errors": {
+                    "value": [
+                        "The value field must be a number."
+                    ]
+                },
+                "message": "The value field must be a number."
+            },
+            "content_type": "application/json",
+            "request": "POST health-metric: value not a number",
+            "status": 422
+        },
+        {
+            "body": [
+                {
+                    "bucket_hour": null,
+                    "created_at": "2026-12-23 12:35:17",
+                    "deleted_at": null,
+                    "external_service": null,
+                    "id": "c57e839e-278d-4337-b35a-6f12ca8508c5",
+                    "metadata": null,
+                    "recorded_at": "2026-12-22 04:00:00",
+                    "source": "manual",
+                    "type": "steps",
+                    "unit": null,
+                    "updated_at": "2026-12-23 12:35:17",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                    "value": "7.0000"
+                },
+                {
+                    "bucket_hour": null,
+                    "created_at": "2026-12-23 12:35:16",
+                    "deleted_at": null,
+                    "external_service": null,
+                    "id": "daf4e3ee-fec0-481a-87c7-bf5d0236459e",
+                    "metadata": null,
+                    "recorded_at": "2026-12-22 03:00:00",
+                    "source": "manual",
+                    "type": "weight",
+                    "unit": null,
+                    "updated_at": "2026-12-23 12:35:16",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                    "value": "1000000000000.0000"
+                },
+                {
+                    "bucket_hour": null,
+                    "created_at": "2026-12-23 12:35:15",
+                    "deleted_at": null,
+                    "external_service": null,
+                    "id": "59653078-725f-4207-a517-ce6bb366c509",
+                    "metadata": null,
+                    "recorded_at": "2026-12-22 02:00:00",
+                    "source": "manual",
+                    "type": "weight",
+                    "unit": null,
+                    "updated_at": "2026-12-23 12:35:15",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                    "value": "-5.5000"
+                },
+                {
+                    "bucket_hour": null,
+                    "created_at": "2026-12-23 12:35:14",
+                    "deleted_at": null,
+                    "external_service": null,
+                    "id": "533dfa06-a8ff-498c-a09e-4ef4a041188d",
+                    "metadata": null,
+                    "recorded_at": "2026-12-22 01:00:00",
+                    "source": "manual",
+                    "type": "weight",
+                    "unit": null,
+                    "updated_at": "2026-12-23 12:35:14",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                    "value": "0.3000"
+                },
+                {
+                    "bucket_hour": null,
+                    "created_at": "2026-12-23 12:35:13",
+                    "deleted_at": null,
+                    "external_service": null,
+                    "id": "8258259a-21f0-44aa-ba6c-08a66a894251",
+                    "metadata": null,
+                    "recorded_at": "2026-12-22 00:00:00",
+                    "source": "scale",
+                    "type": "weight",
+                    "unit": "kg",
+                    "updated_at": "2026-12-23 12:35:13",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                    "value": "12.3457"
+                }
+            ],
+            "content_type": "application/json",
+            "request": "GET health-metric",
+            "status": 200
+        },
+        {
+            "body": {
+                "data": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:17",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "c57e839e-278d-4337-b35a-6f12ca8508c5",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "steps",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:17",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "7.0000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:16",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "daf4e3ee-fec0-481a-87c7-bf5d0236459e",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:16",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "1000000000000.0000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:15",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "59653078-725f-4207-a517-ce6bb366c509",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:15",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "-5.5000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:14",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "533dfa06-a8ff-498c-a09e-4ef4a041188d",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:14",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "0.3000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:13",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8258259a-21f0-44aa-ba6c-08a66a894251",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 00:00:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 12:35:13",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "12.3457"
+                    }
+                ],
+                "meta": {
+                    "available_sources": [
+                        "manual",
+                        "scale"
+                    ],
+                    "current_page": 1,
+                    "last_page": 1,
+                    "per_page": 100,
+                    "total": 5
+                }
+            },
+            "content_type": "application/json",
+            "request": "GET health-metric?page=1",
+            "status": 200
+        },
+        {
+            "body": {
+                "data": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:15",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "59653078-725f-4207-a517-ce6bb366c509",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:15",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "-5.5000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:14",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "533dfa06-a8ff-498c-a09e-4ef4a041188d",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:14",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "0.3000"
+                    }
+                ],
+                "meta": {
+                    "available_sources": [
+                        "manual",
+                        "scale"
+                    ],
+                    "current_page": 2,
+                    "last_page": 3,
+                    "per_page": 2,
+                    "total": 5
+                }
+            },
+            "content_type": "application/json",
+            "request": "GET health-metric?per_page=2&page=2",
+            "status": 200
+        },
+        {
+            "body": {
+                "data": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:17",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "c57e839e-278d-4337-b35a-6f12ca8508c5",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "steps",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:17",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "7.0000"
+                    }
+                ],
+                "meta": {
+                    "available_sources": [
+                        "manual",
+                        "scale"
+                    ],
+                    "current_page": 1,
+                    "last_page": 5,
+                    "per_page": 1,
+                    "total": 5
+                }
+            },
+            "content_type": "application/json",
+            "request": "GET health-metric?per_page=0",
+            "status": 200
+        },
+        {
+            "body": {
+                "data": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:17",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "c57e839e-278d-4337-b35a-6f12ca8508c5",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "steps",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:17",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "7.0000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:16",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "daf4e3ee-fec0-481a-87c7-bf5d0236459e",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:16",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "1000000000000.0000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:15",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "59653078-725f-4207-a517-ce6bb366c509",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:15",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "-5.5000"
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:14",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "533dfa06-a8ff-498c-a09e-4ef4a041188d",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:14",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": "0.3000"
+                    }
+                ],
+                "meta": {
+                    "available_sources": [
+                        "manual",
+                        "scale"
+                    ],
+                    "current_page": 1,
+                    "last_page": 1,
+                    "per_page": 100,
+                    "total": 4
+                }
+            },
+            "content_type": "application/json",
+            "request": "GET health-metric?source=manual&page=1",
+            "status": 200
+        },
+        {
+            "body": [
+                {
+                    "bucket_hour": null,
+                    "created_at": "2026-12-23 12:35:13",
+                    "deleted_at": null,
+                    "external_service": null,
+                    "id": "8258259a-21f0-44aa-ba6c-08a66a894251",
+                    "metadata": null,
+                    "recorded_at": "2026-12-22 00:00:00",
+                    "source": "scale",
+                    "type": "weight",
+                    "unit": "kg",
+                    "updated_at": "2026-12-23 12:35:13",
+                    "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                    "value": "12.3457"
+                }
+            ],
+            "content_type": "application/json",
+            "request": "GET health-metric?source=scale",
+            "status": 200
+        },
+        {
+            "body": {
+                "errors": {
+                    "page": [
+                        "The page field must be at least 1."
+                    ]
+                },
+                "message": "The page field must be at least 1."
+            },
+            "content_type": "application/json",
+            "request": "GET health-metric?page=0",
+            "status": 422
+        },
+        {
+            "body": {
+                "bucket_hour": null,
+                "created_at": "2026-12-23 12:35:13",
+                "deleted_at": null,
+                "external_service": null,
+                "id": "8258259a-21f0-44aa-ba6c-08a66a894251",
+                "metadata": null,
+                "recorded_at": "2026-12-22 00:00:00",
+                "source": "scale",
+                "type": "weight",
+                "unit": "kg",
+                "updated_at": "2026-12-23 12:35:13",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "value": "12.3457"
+            },
+            "content_type": "application/json",
+            "request": "GET health-metric/{id}",
+            "status": 200
+        },
+        {
+            "body": {
+                "bucket_hour": null,
+                "created_at": "2026-12-23 12:35:13",
+                "deleted_at": null,
+                "external_service": null,
+                "id": "8258259a-21f0-44aa-ba6c-08a66a894251",
+                "metadata": null,
+                "recorded_at": "2026-12-22 01:30:00",
+                "source": "scale",
+                "type": "weight",
+                "unit": null,
+                "updated_at": "2026-12-23 12:35:27",
+                "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                "value": "70.0001"
+            },
+            "content_type": "application/json",
+            "request": "PUT health-metric/{id}",
+            "status": 200
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\HealthMetric] f0e1d2c3-b4a5-4968-8776-655443322110"
+            },
+            "content_type": "application/json",
+            "request": "GET health-metric/{id}: not found",
+            "status": 404
+        },
+        {
+            "body": "",
+            "content_type": null,
+            "request": "DELETE health-metric/{id}",
+            "status": 204
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\HealthMetric] 533dfa06-a8ff-498c-a09e-4ef4a041188d"
+            },
+            "content_type": "application/json",
+            "request": "DELETE health-metric/{id}: removed already",
+            "status": 404
+        },
+        {
+            "body": {
+                "services": [
+                    {
+                        "configured": false,
+                        "external_service": "google-health"
+                    }
+                ]
+            },
+            "content_type": "application/json",
+            "request": "GET service-credentials: none",
+            "status": 200
+        },
+        {
+            "body": {
+                "errors": {
+                    "client_id": [
+                        "The client id field is required."
+                    ]
+                },
+                "message": "The client id field is required."
+            },
+            "content_type": "application/json",
+            "request": "POST service-credentials: no client id",
+            "status": 422
+        },
+        {
+            "body": {
+                "error": "unknown_service"
+            },
+            "content_type": "application/json",
+            "request": "POST service-credentials: unknown service",
+            "status": 422
+        },
+        {
+            "body": {
+                "error": "validation_error",
+                "messages": {
+                    "redirect_uri": [
+                        "The redirect URI is invalid."
+                    ]
+                }
+            },
+            "content_type": "application/json",
+            "request": "POST service-credentials: plain http redirect",
+            "status": 422
+        },
+        {
+            "body": {
+                "client_id": "upgrade-client-id",
+                "external_service": "google-health",
+                "has_secret": true,
+                "last_verification_outcome": null,
+                "last_verified_at": null,
+                "redirect_uri": "https://life-log.example.test/callback",
+                "secret_updated_at": "2026-12-23T12:35:35.000000Z",
+                "version": 1
+            },
+            "content_type": "application/json",
+            "request": "POST service-credentials",
+            "status": 201
+        },
+        {
+            "body": {
+                "error": "already_configured"
+            },
+            "content_type": "application/json",
+            "request": "POST service-credentials: configured already",
+            "status": 409
+        },
+        {
+            "body": {
+                "services": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "configured": true,
+                        "external_service": "google-health",
+                        "has_secret": true,
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23T12:35:35.000000Z",
+                        "version": 1
+                    }
+                ]
+            },
+            "content_type": "application/json",
+            "request": "GET service-credentials",
+            "status": 200
+        },
+        {
+            "body": {
+                "error": "not_found"
+            },
+            "content_type": "application/json",
+            "request": "PUT service-credentials/{service}: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "client_id": "upgrade-client-id",
+                "external_service": "google-health",
+                "has_secret": true,
+                "last_verification_outcome": null,
+                "last_verified_at": null,
+                "redirect_uri": "https://life-log.example.test/callback",
+                "secret_updated_at": "2026-12-23T12:35:39.000000Z",
+                "version": 2
+            },
+            "content_type": "application/json",
+            "request": "PUT service-credentials/{service}: secret rotated",
+            "status": 200
+        },
+        {
+            "body": {
+                "error": "validation_error",
+                "messages": {
+                    "redirect_uri": [
+                        "The redirect URI is invalid."
+                    ]
+                }
+            },
+            "content_type": "application/json",
+            "request": "PUT service-credentials/{service}: bad redirect",
+            "status": 422
+        },
+        {
+            "body": {
+                "outcome": "indeterminate",
+                "verified_at": "2026-12-23T12:35:41.000000Z"
+            },
+            "content_type": "application/json",
+            "request": "POST service-credentials/{service}/verify",
+            "status": 200
+        },
+        {
+            "body": {
+                "error": "not_found"
+            },
+            "content_type": "application/json",
+            "request": "POST service-credentials/{service}/verify: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "connections": []
+            },
+            "content_type": "application/json",
+            "request": "GET connected-accounts: none",
+            "status": 200
+        },
+        {
+            "body": {
+                "error": "service_unavailable",
+                "message": "The service is not available on this instance."
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts: unknown service",
+            "status": 422
+        },
+        {
+            "body": {
+                "errors": {
+                    "external_service": [
+                        "The external service field is required."
+                    ]
+                },
+                "message": "The external service field is required."
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts: no service",
+            "status": 422
+        },
+        {
+            "body": {
+                "authorization_url": "https://accounts.google.com/o/oauth2/v2/auth?client_id=upgrade-client-id&redirect_uri=https%3A%2F%2Flife-log.example.test%2Fcallback&scope=https%3A%2F%2Fhealth.googleapis.com%2Fauth%2Fgooglehealth.activity_and_fitness.readonly+https%3A%2F%2Fhealth.googleapis.com%2Fauth%2Fgooglehealth.health_metrics_and_measurements.readonly+https%3A%2F%2Fhealth.googleapis.com%2Fauth%2Fgooglehealth.sleep.readonly&response_type=code&access_type=offline&prompt=consent&state=%3Cstate%3E",
+                "expires_at": "2026-12-23T13:35:46.000000Z"
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts",
+            "status": 201
+        },
+        {
+            "body": {
+                "error": "connection_not_completed"
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts/callback: wrong state",
+            "status": 422
+        },
+        {
+            "body": {
+                "errors": {
+                    "code": [
+                        "The code field is required."
+                    ]
+                },
+                "message": "The code field is required."
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts/callback: missing code",
+            "status": 422
+        },
+        {
+            "body": {
+                "external_service": "google-health",
+                "id": "2ca69b44-4dbb-4f68-842b-9fbf582256e2",
+                "reconnected": false,
+                "status": "healthy"
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts/callback",
+            "status": 201
+        },
+        {
+            "body": {
+                "error": "connection_not_completed"
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts/callback: used already",
+            "status": 422
+        },
+        {
+            "body": {
+                "connections": [
+                    {
+                        "connected_at": "2026-12-23T12:35:49.000000Z",
+                        "external_service": "google-health",
+                        "granted_scopes": [
+                            "activity_and_fitness",
+                            "health_metrics",
+                            "sleep"
+                        ],
+                        "granted_types": [
+                            "steps",
+                            "heart_rate",
+                            "calories_burned",
+                            "workout",
+                            "weight",
+                            "sleep"
+                        ],
+                        "id": "2ca69b44-4dbb-4f68-842b-9fbf582256e2",
+                        "last_successful_sync_at": null,
+                        "missing_types": [],
+                        "needs_attention_reason": null,
+                        "status": "healthy"
+                    }
+                ]
+            },
+            "content_type": "application/json",
+            "request": "GET connected-accounts",
+            "status": 200
+        },
+        {
+            "body": {
+                "connected_at": "2026-12-23T12:35:49.000000Z",
+                "external_service": "google-health",
+                "granted_scopes": [
+                    "activity_and_fitness",
+                    "health_metrics",
+                    "sleep"
+                ],
+                "granted_types": [
+                    "steps",
+                    "heart_rate",
+                    "calories_burned",
+                    "workout",
+                    "weight",
+                    "sleep"
+                ],
+                "id": "2ca69b44-4dbb-4f68-842b-9fbf582256e2",
+                "last_successful_sync_at": null,
+                "missing_types": [],
+                "needs_attention_reason": null,
+                "status": "healthy"
+            },
+            "content_type": "application/json",
+            "request": "GET connected-accounts/{id}",
+            "status": 200
+        },
+        {
+            "body": {
+                "error": "not_found"
+            },
+            "content_type": "application/json",
+            "request": "GET connected-accounts/{id}: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "status": "queued"
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts/{id}/sync",
+            "status": 202
+        },
+        {
+            "body": {
+                "error": "not_found"
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts/{id}/sync: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "connections_marked_needing_attention": 1,
+                "removed": true
+            },
+            "content_type": "application/json",
+            "request": "DELETE service-credentials/{service}",
+            "status": 200
+        },
+        {
+            "body": {
+                "connected_at": "2026-12-23T12:35:49.000000Z",
+                "external_service": "google-health",
+                "granted_scopes": [
+                    "activity_and_fitness",
+                    "health_metrics",
+                    "sleep"
+                ],
+                "granted_types": [
+                    "steps",
+                    "heart_rate",
+                    "calories_burned",
+                    "workout",
+                    "weight",
+                    "sleep"
+                ],
+                "id": "2ca69b44-4dbb-4f68-842b-9fbf582256e2",
+                "last_successful_sync_at": null,
+                "missing_types": [],
+                "needs_attention_reason": "credential_removed",
+                "status": "needs_attention"
+            },
+            "content_type": "application/json",
+            "request": "GET connected-accounts/{id}: needs attention",
+            "status": 200
+        },
+        {
+            "body": {
+                "error": "needs_attention",
+                "reason": "credential_removed"
+            },
+            "content_type": "application/json",
+            "request": "POST connected-accounts/{id}/sync: needs attention",
+            "status": 409
+        },
+        {
+            "body": {
+                "error": "not_found"
+            },
+            "content_type": "application/json",
+            "request": "DELETE service-credentials/{service}: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "disconnected": true,
+                "revocation_confirmed": false
+            },
+            "content_type": "application/json",
+            "request": "DELETE connected-accounts/{id}",
+            "status": 200
+        },
+        {
+            "body": {
+                "error": "not_found"
+            },
+            "content_type": "application/json",
+            "request": "DELETE connected-accounts/{id}: not found",
+            "status": 404
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\Entry] 9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6"
+            },
+            "content_type": "application/json",
+            "request": "GET entry/{id}: another person's",
+            "status": 404
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\Location] 99ccc8d0-7550-49ac-8bbb-8ff14395b742"
+            },
+            "content_type": "application/json",
+            "request": "DELETE location/{id}: another person's",
+            "status": 404
+        },
+        {
+            "body": "",
+            "content_type": null,
+            "request": "DELETE entry/{id}",
+            "status": 204
+        },
+        {
+            "body": {
+                "message": "No query results for model [ClarionApp\\LifeLogBackend\\Models\\Entry] 9ed4a4ef-0538-4cf4-8fcf-33c7b42df7e6"
+            },
+            "content_type": "application/json",
+            "request": "DELETE entry/{id}: removed already",
+            "status": 404
+        },
+        {
+            "body": "",
+            "content_type": null,
+            "request": "DELETE location/{id}",
+            "status": 204
+        },
+        {
+            "body": [],
+            "content_type": "application/json",
+            "request": "GET location: removed",
+            "status": 200
+        }
+    ],
+    "captured_on": "11.55.0"
+}

@@ -1,0 +1,113 @@
+{
+    "captured_on": "11.55.0",
+    "events": [
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:rollup",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 * * * *",
+            "mutex_name": "framework/schedule-33df142efdfd0c67de89bfb989025fce891d44f0",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:promote-measurements",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 * * * *",
+            "mutex_name": "framework/schedule-02d92f863911c5fb5fe113fac8fc50831cd18c7a",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:prune-raw-measurements",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 0 * * *",
+            "mutex_name": "framework/schedule-65b904a736e902b0e0d5c97d46aa9d382719f2a1",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:promote-sessions",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 * * * *",
+            "mutex_name": "framework/schedule-bd38f92c6e10eaa0345b091e0ec78cd9caf6a50d",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:prune-raw-sessions",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 0 * * *",
+            "mutex_name": "framework/schedule-54be4f5d62ffe951da0bad5ed404115254e9d3c4",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:sync-accounts",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 * * * *",
+            "mutex_name": "framework/schedule-ae3a49c0120783c301c3f380a7a6848ceaf2e11f",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:backfill-accounts",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "*/15 * * * *",
+            "mutex_name": "framework/schedule-f2182a70191a6a9b814aecf94044f857efd9bb2e",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:prune-sync-attempts",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 0 * * *",
+            "mutex_name": "framework/schedule-2a2a881de960c454362de9f756d675203579c94f",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        },
+        {
+            "class": "Illuminate\\Console\\Scheduling\\Event",
+            "command": "php artisan life-log:prune-connection-attempts",
+            "description": null,
+            "expires_at": 1440,
+            "expression": "0 * * * *",
+            "mutex_name": "framework/schedule-865bf875be8efe9d18bd15aa50a3060afcb584b1",
+            "on_one_server": false,
+            "run_in_background": false,
+            "timezone": "UTC",
+            "without_overlapping": true
+        }
+    ]
+}

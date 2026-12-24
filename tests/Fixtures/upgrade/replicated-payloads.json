@@ -1,0 +1,3597 @@
+{
+    "captured_on": "11.55.0",
+    "steps": [
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "client_id": "upgrade-client-id",
+                            "client_secret": "upgrade-client-secret",
+                            "created_at": "2026-12-23 12:34:57",
+                            "external_service": "google-health",
+                            "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                            "redirect_uri": "https://life-log.example.test/callback",
+                            "secret_updated_at": "2026-12-23 12:34:57",
+                            "updated_at": "2026-12-23 12:34:57",
+                            "version": 1
+                        },
+                        "tableName": "life_log_service_credentials"
+                    },
+                    "key": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                    "raw": "{\"tableName\":\"life_log_service_credentials\",\"tableData\":{\"version\":1,\"external_service\":\"google-health\",\"client_id\":\"upgrade-client-id\",\"client_secret\":\"upgrade-client-secret\",\"redirect_uri\":\"https:\\/\\/life-log.example.test\\/callback\",\"secret_updated_at\":\"2026-12-23 12:34:57\",\"id\":\"472c1bcc-4e0b-42d7-9d66-e095d2a5c862\",\"updated_at\":\"2026-12-23 12:34:57\",\"created_at\":\"2026-12-23 12:34:57\"}}",
+                    "stream": "life_log_service_credentials"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [],
+                "life_log_entries": [],
+                "life_log_health_metrics": [],
+                "life_log_health_sessions": [],
+                "life_log_locations": [],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:57",
+                        "updated_at": "2026-12-23 12:34:57",
+                        "version": 1
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "a service credential is stored"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "client_id": "upgrade-client-id",
+                            "client_secret": "upgrade-client-secret-2",
+                            "created_at": "2026-12-23 12:34:57",
+                            "deleted_at": null,
+                            "external_service": "google-health",
+                            "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                            "last_verification_outcome": null,
+                            "last_verified_at": null,
+                            "redirect_uri": "https://life-log.example.test/callback",
+                            "secret_updated_at": "2026-12-23 12:34:58",
+                            "updated_at": "2026-12-23 12:34:58",
+                            "version": 2
+                        },
+                        "tableName": "life_log_service_credentials"
+                    },
+                    "key": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                    "raw": "{\"tableName\":\"life_log_service_credentials\",\"tableData\":{\"id\":\"472c1bcc-4e0b-42d7-9d66-e095d2a5c862\",\"external_service\":\"google-health\",\"client_id\":\"upgrade-client-id\",\"client_secret\":\"upgrade-client-secret-2\",\"redirect_uri\":\"https:\\/\\/life-log.example.test\\/callback\",\"version\":2,\"secret_updated_at\":\"2026-12-23 12:34:58\",\"last_verified_at\":null,\"last_verification_outcome\":null,\"created_at\":\"2026-12-23 12:34:57\",\"updated_at\":\"2026-12-23 12:34:58\",\"deleted_at\":null}}",
+                    "stream": "life_log_service_credentials"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [],
+                "life_log_entries": [],
+                "life_log_health_metrics": [],
+                "life_log_health_sessions": [],
+                "life_log_locations": [],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the credential secret is rotated"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "connected_at": "2026-12-23 12:34:59",
+                            "created_at": "2026-12-23 12:34:59",
+                            "external_service": "google-health",
+                            "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                            "sync_state": "normal",
+                            "updated_at": "2026-12-23 12:34:59",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                        },
+                        "tableName": "life_log_connected_accounts"
+                    },
+                    "key": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                    "raw": "{\"tableName\":\"life_log_connected_accounts\",\"tableData\":{\"id\":\"b9d77acb-1786-409f-8b15-f369f58f7306\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"external_service\":\"google-health\",\"sync_state\":\"normal\",\"connected_at\":\"2026-12-23 12:34:59\",\"updated_at\":\"2026-12-23 12:34:59\",\"created_at\":\"2026-12-23 12:34:59\"}}",
+                    "stream": "life_log_connected_accounts"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [],
+                "life_log_health_metrics": [],
+                "life_log_health_sessions": [],
+                "life_log_locations": [],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "a Google account is connected"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:00",
+                            "description": "A bridge",
+                            "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                            "latitude": 51.5007,
+                            "longitude": -0.1246,
+                            "updated_at": "2026-12-23 12:35:00",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "visited_at": "2026-12-22 09:30:00"
+                        },
+                        "tableName": "life_log_locations"
+                    },
+                    "key": "a437e080-fe23-4704-9097-7f900e4152af",
+                    "raw": "{\"tableName\":\"life_log_locations\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"latitude\":51.5007,\"longitude\":-0.1246,\"description\":\"A bridge\",\"visited_at\":\"2026-12-22 09:30:00\",\"id\":\"a437e080-fe23-4704-9097-7f900e4152af\",\"updated_at\":\"2026-12-23 12:35:00\",\"created_at\":\"2026-12-23 12:35:00\"}}",
+                    "stream": "life_log_locations"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [],
+                "life_log_health_metrics": [],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A bridge",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 51.5007,
+                        "longitude": -0.1246,
+                        "updated_at": "2026-12-23 12:35:00",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": "2026-12-22 09:30:00"
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "a location is recorded"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:00",
+                            "deleted_at": null,
+                            "description": "A tower",
+                            "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                            "latitude": "48.85837",
+                            "longitude": "2.294481",
+                            "updated_at": "2026-12-23 12:35:01",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "visited_at": null
+                        },
+                        "tableName": "life_log_locations"
+                    },
+                    "key": "a437e080-fe23-4704-9097-7f900e4152af",
+                    "raw": "{\"tableName\":\"life_log_locations\",\"tableData\":{\"id\":\"a437e080-fe23-4704-9097-7f900e4152af\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"latitude\":\"48.85837\",\"longitude\":\"2.294481\",\"description\":\"A tower\",\"visited_at\":null,\"created_at\":\"2026-12-23 12:35:00\",\"updated_at\":\"2026-12-23 12:35:01\",\"deleted_at\":null}}",
+                    "stream": "life_log_locations"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [],
+                "life_log_health_metrics": [],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the location is changed"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "content": "Walked across.\nAte well — très bien.",
+                            "created_at": "2026-12-23 12:35:02",
+                            "entry_date": "2026-12-22 18:00:00",
+                            "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                            "location_id": "a437e080-fe23-4704-9097-7f900e4152af",
+                            "title": "A day out",
+                            "updated_at": "2026-12-23 12:35:02",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                        },
+                        "tableName": "life_log_entries"
+                    },
+                    "key": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                    "raw": "{\"tableName\":\"life_log_entries\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"title\":\"A day out\",\"content\":\"Walked across.\\nAte well \\u2014 tr\\u00e8s bien.\",\"entry_date\":\"2026-12-22 18:00:00\",\"location_id\":\"a437e080-fe23-4704-9097-7f900e4152af\",\"id\":\"af9fc1e2-1513-4cea-9ac0-96fb86f74891\",\"updated_at\":\"2026-12-23 12:35:02\",\"created_at\":\"2026-12-23 12:35:02\"}}",
+                    "stream": "life_log_entries"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked across.\nAte well — très bien.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22 18:00:00",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "title": "A day out",
+                        "updated_at": "2026-12-23 12:35:02",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "an entry is written"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "content": "Walked further.",
+                            "created_at": "2026-12-23 12:35:02",
+                            "deleted_at": null,
+                            "entry_date": "2026-12-22",
+                            "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                            "location_id": null,
+                            "title": "A long day out",
+                            "updated_at": "2026-12-23 12:35:03",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                        },
+                        "tableName": "life_log_entries"
+                    },
+                    "key": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                    "raw": "{\"tableName\":\"life_log_entries\",\"tableData\":{\"id\":\"af9fc1e2-1513-4cea-9ac0-96fb86f74891\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"title\":\"A long day out\",\"content\":\"Walked further.\",\"entry_date\":\"2026-12-22\",\"location_id\":null,\"created_at\":\"2026-12-23 12:35:02\",\"updated_at\":\"2026-12-23 12:35:03\",\"deleted_at\":null}}",
+                    "stream": "life_log_entries"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the entry is changed"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                            "recorded_at": "2026-12-22 00:00:00",
+                            "source": "scale",
+                            "type": "weight",
+                            "unit": "kg",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "12.3457"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"12.3457\",\"recorded_at\":\"2026-12-22 00:00:00\",\"source\":\"scale\",\"unit\":\"kg\",\"id\":\"8e4db44b-9c37-4227-9a92-45c4ce8810a7\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                            "recorded_at": "2026-12-22 01:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "0.3000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"0.3000\",\"recorded_at\":\"2026-12-22 01:00:00\",\"source\":\"manual\",\"id\":\"e60d0855-5199-468c-bbaa-3dc1c7ebc2be\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                            "recorded_at": "2026-12-22 02:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "-5.5000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"-5.5000\",\"recorded_at\":\"2026-12-22 02:00:00\",\"source\":\"manual\",\"id\":\"73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                            "recorded_at": "2026-12-22 03:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "999999999999.9999"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"999999999999.9999\",\"recorded_at\":\"2026-12-22 03:00:00\",\"source\":\"manual\",\"id\":\"b2902f9c-64f5-4df3-b57a-111e7f575543\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                            "recorded_at": "2026-12-22 04:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "1000.0000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"1000.0000\",\"recorded_at\":\"2026-12-22 04:00:00\",\"source\":\"manual\",\"id\":\"da81215c-0e21-423d-a3de-96dd94b2dd93\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                            "recorded_at": "2026-12-22 05:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "0.0000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"0.0000\",\"recorded_at\":\"2026-12-22 05:00:00\",\"source\":\"manual\",\"id\":\"bb11d3de-027c-4d95-b4af-000689c5f203\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                            "recorded_at": "2026-12-22 06:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "0.3333"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"0.3333\",\"recorded_at\":\"2026-12-22 06:00:00\",\"source\":\"manual\",\"id\":\"a0c34fa0-5130-4f40-8c63-874698f67080\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:04",
+                            "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                            "recorded_at": "2026-12-22 07:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "updated_at": "2026-12-23 12:35:04",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "7.0000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"value\":\"7.0000\",\"recorded_at\":\"2026-12-22 07:00:00\",\"source\":\"manual\",\"id\":\"60e989f3-e0d3-44e7-aaa4-3347a75f932c\",\"updated_at\":\"2026-12-23 12:35:04\",\"created_at\":\"2026-12-23 12:35:04\"}}",
+                    "stream": "life_log_health_metrics"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 00:00:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 12.3457
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            "step": "health metrics are entered"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "bucket_hour": null,
+                            "created_at": "2026-12-23 12:35:04",
+                            "deleted_at": null,
+                            "external_service": null,
+                            "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                            "metadata": null,
+                            "recorded_at": "2026-12-22 01:30:00",
+                            "source": "scale",
+                            "type": "weight",
+                            "unit": null,
+                            "updated_at": "2026-12-23 12:35:05",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "70.0001"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"id\":\"8e4db44b-9c37-4227-9a92-45c4ce8810a7\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"source\":\"scale\",\"unit\":null,\"external_service\":null,\"bucket_hour\":null,\"metadata\":null,\"value\":\"70.0001\",\"recorded_at\":\"2026-12-22 01:30:00\",\"created_at\":\"2026-12-23 12:35:04\",\"updated_at\":\"2026-12-23 12:35:05\",\"deleted_at\":null}}",
+                    "stream": "life_log_health_metrics"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "a health metric is changed"
+        },
+        {
+            "publications": [],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [],
+            "step": "a sync brings readings"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "bucket_hour": "2026-12-23 14:00:00",
+                            "created_at": "2026-12-23 14:35:07",
+                            "external_service": "google-health",
+                            "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                            "recorded_at": "2026-12-23 14:00:00",
+                            "source": "google-health",
+                            "type": "steps",
+                            "unit": "count",
+                            "updated_at": "2026-12-23 14:35:07",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "215.0000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"external_service\":\"google-health\",\"type\":\"steps\",\"unit\":\"count\",\"bucket_hour\":\"2026-12-23 14:00:00\",\"value\":\"215.0000\",\"source\":\"google-health\",\"recorded_at\":\"2026-12-23 14:00:00\",\"id\":\"2340b705-5f4a-4b4b-a5c2-7788a56ac7f7\",\"updated_at\":\"2026-12-23 14:35:07\",\"created_at\":\"2026-12-23 14:35:07\"}}",
+                    "stream": "life_log_health_metrics"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the hourly rollup writes metrics"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 14:35:08",
+                            "external_service": "google-health",
+                            "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                            "recorded_at": "2026-12-23 14:05:06",
+                            "source": "google-health",
+                            "type": "heart_rate",
+                            "unit": "bpm",
+                            "updated_at": "2026-12-23 14:35:08",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "72.5000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"external_service\":\"google-health\",\"type\":\"heart_rate\",\"unit\":\"bpm\",\"recorded_at\":\"2026-12-23 14:05:06\",\"value\":\"72.5000\",\"source\":\"google-health\",\"id\":\"ec6fde95-72e4-4a45-bca5-a14c9c576947\",\"updated_at\":\"2026-12-23 14:35:08\",\"created_at\":\"2026-12-23 14:35:08\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 14:35:08",
+                            "external_service": "google-health",
+                            "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                            "recorded_at": "2026-12-23 14:06:06",
+                            "source": "google-health",
+                            "type": "heart_rate",
+                            "unit": "bpm",
+                            "updated_at": "2026-12-23 14:35:08",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "74.0000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"external_service\":\"google-health\",\"type\":\"heart_rate\",\"unit\":\"bpm\",\"recorded_at\":\"2026-12-23 14:06:06\",\"value\":\"74.0000\",\"source\":\"google-health\",\"id\":\"3e499e80-8831-4b48-9b3a-564123b05efb\",\"updated_at\":\"2026-12-23 14:35:08\",\"created_at\":\"2026-12-23 14:35:08\"}}",
+                    "stream": "life_log_health_metrics"
+                },
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 14:35:08",
+                            "external_service": "google-health",
+                            "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                            "recorded_at": "2026-12-23 14:05:06",
+                            "source": "google-health",
+                            "type": "weight",
+                            "unit": "kg",
+                            "updated_at": "2026-12-23 14:35:08",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "70.2500"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "3dccaa66-602d-4694-b203-4d121367656a",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"external_service\":\"google-health\",\"type\":\"weight\",\"unit\":\"kg\",\"recorded_at\":\"2026-12-23 14:05:06\",\"value\":\"70.2500\",\"source\":\"google-health\",\"id\":\"3dccaa66-602d-4694-b203-4d121367656a\",\"updated_at\":\"2026-12-23 14:35:08\",\"created_at\":\"2026-12-23 14:35:08\"}}",
+                    "stream": "life_log_health_metrics"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null,
+                null,
+                null
+            ],
+            "step": "direct readings are promoted"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 14:35:09",
+                            "ended_at": "2026-12-23 14:05:06",
+                            "external_id": "sleep-1798034706",
+                            "external_service": "google-health",
+                            "id": "5e34a012-43e7-41dc-ab7a-e4d7aa340992",
+                            "session_type": "sleep",
+                            "source": "google-health",
+                            "started_at": "2026-12-23 06:05:06",
+                            "summary_values": {
+                                "asleep_duration": "27000.0000",
+                                "duration": "28800.0000"
+                            },
+                            "updated_at": "2026-12-23 14:35:09",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                        },
+                        "tableName": "life_log_health_sessions"
+                    },
+                    "key": "5e34a012-43e7-41dc-ab7a-e4d7aa340992",
+                    "raw": "{\"tableName\":\"life_log_health_sessions\",\"tableData\":{\"external_service\":\"google-health\",\"external_id\":\"sleep-1798034706\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"session_type\":\"sleep\",\"started_at\":\"2026-12-23 06:05:06\",\"ended_at\":\"2026-12-23 14:05:06\",\"summary_values\":{\"asleep_duration\":\"27000.0000\",\"duration\":\"28800.0000\"},\"source\":\"google-health\",\"id\":\"5e34a012-43e7-41dc-ab7a-e4d7aa340992\",\"updated_at\":\"2026-12-23 14:35:09\",\"created_at\":\"2026-12-23 14:35:09\"}}",
+                    "stream": "life_log_health_sessions"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                "Error: Object of class stdClass could not be converted to string"
+            ],
+            "step": "sessions are promoted"
+        },
+        {
+            "publications": [],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [],
+            "step": "the rollup runs again with nothing new"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "bucket_hour": null,
+                            "created_at": "2026-12-23 12:35:04",
+                            "deleted_at": "2026-12-23 14:35:11",
+                            "external_service": null,
+                            "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                            "metadata": null,
+                            "recorded_at": "2026-12-22 01:00:00",
+                            "source": "manual",
+                            "type": "weight",
+                            "unit": null,
+                            "updated_at": "2026-12-23 14:35:11",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "value": "0.3000"
+                        },
+                        "tableName": "life_log_health_metrics"
+                    },
+                    "key": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                    "raw": "{\"tableName\":\"life_log_health_metrics\",\"tableData\":{\"id\":\"e60d0855-5199-468c-bbaa-3dc1c7ebc2be\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"type\":\"weight\",\"source\":\"manual\",\"unit\":null,\"external_service\":null,\"bucket_hour\":null,\"metadata\":null,\"value\":\"0.3000\",\"recorded_at\":\"2026-12-22 01:00:00\",\"created_at\":\"2026-12-23 12:35:04\",\"updated_at\":\"2026-12-23 14:35:11\",\"deleted_at\":\"2026-12-23 14:35:11\"}}",
+                    "stream": "life_log_health_metrics"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": null,
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 12:35:03",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": "2026-12-23 14:35:11",
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 14:35:11",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "a health metric is removed"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "content": "Walked further.",
+                            "created_at": "2026-12-23 12:35:02",
+                            "deleted_at": "2026-12-23 14:35:12",
+                            "entry_date": "2026-12-22",
+                            "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                            "location_id": null,
+                            "title": "A long day out",
+                            "updated_at": "2026-12-23 14:35:12",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                        },
+                        "tableName": "life_log_entries"
+                    },
+                    "key": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                    "raw": "{\"tableName\":\"life_log_entries\",\"tableData\":{\"id\":\"af9fc1e2-1513-4cea-9ac0-96fb86f74891\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"title\":\"A long day out\",\"content\":\"Walked further.\",\"entry_date\":\"2026-12-22\",\"location_id\":null,\"created_at\":\"2026-12-23 12:35:02\",\"updated_at\":\"2026-12-23 14:35:12\",\"deleted_at\":\"2026-12-23 14:35:12\"}}",
+                    "stream": "life_log_entries"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": "2026-12-23 14:35:12",
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 14:35:12",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": "2026-12-23 14:35:11",
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 14:35:11",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": null,
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 12:35:01",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the entry is removed"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "created_at": "2026-12-23 12:35:00",
+                            "deleted_at": "2026-12-23 14:35:13",
+                            "description": "A tower",
+                            "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                            "latitude": 48.85837,
+                            "longitude": 2.294481,
+                            "updated_at": "2026-12-23 14:35:13",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                            "visited_at": null
+                        },
+                        "tableName": "life_log_locations"
+                    },
+                    "key": "a437e080-fe23-4704-9097-7f900e4152af",
+                    "raw": "{\"tableName\":\"life_log_locations\",\"tableData\":{\"id\":\"a437e080-fe23-4704-9097-7f900e4152af\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"latitude\":48.85837,\"longitude\":2.294481,\"description\":\"A tower\",\"visited_at\":null,\"created_at\":\"2026-12-23 12:35:00\",\"updated_at\":\"2026-12-23 14:35:13\",\"deleted_at\":\"2026-12-23 14:35:13\"}}",
+                    "stream": "life_log_locations"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 12:34:59",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": "2026-12-23 14:35:12",
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 14:35:12",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": "2026-12-23 14:35:11",
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 14:35:11",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": "2026-12-23 14:35:13",
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 14:35:13",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the location is removed"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "connected_at": "2026-12-23 12:34:59",
+                            "created_at": "2026-12-23 12:34:59",
+                            "deleted_at": "2026-12-23 14:35:14",
+                            "external_service": "google-health",
+                            "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                            "sync_state": "normal",
+                            "updated_at": "2026-12-23 14:35:14",
+                            "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                        },
+                        "tableName": "life_log_connected_accounts"
+                    },
+                    "key": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                    "raw": "{\"tableName\":\"life_log_connected_accounts\",\"tableData\":{\"id\":\"b9d77acb-1786-409f-8b15-f369f58f7306\",\"user_id\":\"5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f\",\"external_service\":\"google-health\",\"sync_state\":\"normal\",\"connected_at\":\"2026-12-23 12:34:59\",\"created_at\":\"2026-12-23 12:34:59\",\"updated_at\":\"2026-12-23 14:35:14\",\"deleted_at\":\"2026-12-23 14:35:14\"}}",
+                    "stream": "life_log_connected_accounts"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": "2026-12-23 14:35:14",
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 14:35:14",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": "2026-12-23 14:35:12",
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 14:35:12",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": "2026-12-23 14:35:11",
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 14:35:11",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": "2026-12-23 14:35:13",
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 14:35:13",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 12:34:58",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the account is disconnected"
+        },
+        {
+            "publications": [
+                {
+                    "entry": {
+                        "tableData": {
+                            "client_id": "upgrade-client-id",
+                            "client_secret": "upgrade-client-secret-2",
+                            "created_at": "2026-12-23 12:34:57",
+                            "deleted_at": "2026-12-23 14:35:15",
+                            "external_service": "google-health",
+                            "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                            "last_verification_outcome": null,
+                            "last_verified_at": null,
+                            "redirect_uri": "https://life-log.example.test/callback",
+                            "secret_updated_at": "2026-12-23 12:34:58",
+                            "updated_at": "2026-12-23 14:35:15",
+                            "version": 2
+                        },
+                        "tableName": "life_log_service_credentials"
+                    },
+                    "key": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                    "raw": "{\"tableName\":\"life_log_service_credentials\",\"tableData\":{\"id\":\"472c1bcc-4e0b-42d7-9d66-e095d2a5c862\",\"external_service\":\"google-health\",\"client_id\":\"upgrade-client-id\",\"client_secret\":\"upgrade-client-secret-2\",\"redirect_uri\":\"https:\\/\\/life-log.example.test\\/callback\",\"version\":2,\"secret_updated_at\":\"2026-12-23 12:34:58\",\"last_verified_at\":null,\"last_verification_outcome\":null,\"created_at\":\"2026-12-23 12:34:57\",\"updated_at\":\"2026-12-23 14:35:15\",\"deleted_at\":\"2026-12-23 14:35:15\"}}",
+                    "stream": "life_log_service_credentials"
+                }
+            ],
+            "receiver": {
+                "life_log_connected_accounts": [
+                    {
+                        "connected_at": "2026-12-23 12:34:59",
+                        "created_at": "2026-12-23 12:34:59",
+                        "deleted_at": "2026-12-23 14:35:14",
+                        "external_service": "google-health",
+                        "id": "b9d77acb-1786-409f-8b15-f369f58f7306",
+                        "sync_state": "normal",
+                        "updated_at": "2026-12-23 14:35:14",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_entries": [
+                    {
+                        "content": "Walked further.",
+                        "created_at": "2026-12-23 12:35:02",
+                        "deleted_at": "2026-12-23 14:35:12",
+                        "entry_date": "2026-12-22",
+                        "id": "af9fc1e2-1513-4cea-9ac0-96fb86f74891",
+                        "location_id": null,
+                        "title": "A long day out",
+                        "updated_at": "2026-12-23 14:35:12",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f"
+                    }
+                ],
+                "life_log_health_metrics": [
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "8e4db44b-9c37-4227-9a92-45c4ce8810a7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:30:00",
+                        "source": "scale",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:05",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.0001
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": "2026-12-23 14:35:11",
+                        "external_service": null,
+                        "id": "e60d0855-5199-468c-bbaa-3dc1c7ebc2be",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 01:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 14:35:11",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "73f6e264-2a0c-4d94-a0ee-c1f581cf5ebb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 02:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": -5.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "b2902f9c-64f5-4df3-b57a-111e7f575543",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 03:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 999999999999.9999
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "da81215c-0e21-423d-a3de-96dd94b2dd93",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 04:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 1000
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "bb11d3de-027c-4d95-b4af-000689c5f203",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 05:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "a0c34fa0-5130-4f40-8c63-874698f67080",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 06:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 0.3333
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 12:35:04",
+                        "deleted_at": null,
+                        "external_service": null,
+                        "id": "60e989f3-e0d3-44e7-aaa4-3347a75f932c",
+                        "metadata": null,
+                        "recorded_at": "2026-12-22 07:00:00",
+                        "source": "manual",
+                        "type": "weight",
+                        "unit": null,
+                        "updated_at": "2026-12-23 12:35:04",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 7
+                    },
+                    {
+                        "bucket_hour": "2026-12-23 14:00:00",
+                        "created_at": "2026-12-23 14:35:07",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "2340b705-5f4a-4b4b-a5c2-7788a56ac7f7",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:00:00",
+                        "source": "google-health",
+                        "type": "steps",
+                        "unit": "count",
+                        "updated_at": "2026-12-23 14:35:07",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 215
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "ec6fde95-72e4-4a45-bca5-a14c9c576947",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 72.5
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3e499e80-8831-4b48-9b3a-564123b05efb",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:06:06",
+                        "source": "google-health",
+                        "type": "heart_rate",
+                        "unit": "bpm",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 74
+                    },
+                    {
+                        "bucket_hour": null,
+                        "created_at": "2026-12-23 14:35:08",
+                        "deleted_at": null,
+                        "external_service": "google-health",
+                        "id": "3dccaa66-602d-4694-b203-4d121367656a",
+                        "metadata": null,
+                        "recorded_at": "2026-12-23 14:05:06",
+                        "source": "google-health",
+                        "type": "weight",
+                        "unit": "kg",
+                        "updated_at": "2026-12-23 14:35:08",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "value": 70.25
+                    }
+                ],
+                "life_log_health_sessions": [],
+                "life_log_locations": [
+                    {
+                        "created_at": "2026-12-23 12:35:00",
+                        "deleted_at": "2026-12-23 14:35:13",
+                        "description": "A tower",
+                        "id": "a437e080-fe23-4704-9097-7f900e4152af",
+                        "latitude": 48.85837,
+                        "longitude": 2.294481,
+                        "updated_at": "2026-12-23 14:35:13",
+                        "user_id": "5a0c7e1f-3b2d-4c6e-8f90-1a2b3c4d5e6f",
+                        "visited_at": null
+                    }
+                ],
+                "life_log_service_credentials": [
+                    {
+                        "client_id": "upgrade-client-id",
+                        "client_secret": "upgrade-client-secret-2",
+                        "created_at": "2026-12-23 12:34:57",
+                        "deleted_at": "2026-12-23 14:35:15",
+                        "external_service": "google-health",
+                        "id": "472c1bcc-4e0b-42d7-9d66-e095d2a5c862",
+                        "last_verification_outcome": null,
+                        "last_verified_at": null,
+                        "redirect_uri": "https://life-log.example.test/callback",
+                        "secret_updated_at": "2026-12-23 12:34:58",
+                        "updated_at": "2026-12-23 14:35:15",
+                        "version": 2
+                    }
+                ]
+            },
+            "refusals": [
+                null
+            ],
+            "step": "the credential is removed"
+        }
+    ]
+}
